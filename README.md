@@ -20,10 +20,10 @@ Test month (82,325 transactions, $441k of fraud), review cost of $10 per alert, 
 | Logistic regression, Bayes minimum-risk rule (p · amount > $10) | 54.6% | 12.3% |
 | **LightGBM, Bayes minimum-risk rule** | **61.7%** | **6.0%** |
 
-- **The decision rule matters more than the model.** For LightGBM, switching from the 0.5 threshold to the Bayes rule adds 36 percentage points of savings. Switching from logistic regression to LightGBM under the Bayes rule adds 7.1 points (95% cluster-bootstrap interval 1.6–15.3).
+- **The decision rule is at least as important as the model.** Against the best fixed threshold, the Bayes rule adds 9.7 percentage points of savings for LightGBM (95% cluster-bootstrap interval 6.7–12.7). Switching from logistic regression to LightGBM under the Bayes rule adds 7.1 points (1.6–15.3). Relative to the default 0.5 threshold, the Bayes rule adds 36 points.
 - **Value comes from combining probabilities with transaction amounts.** The amount alone saves 41%. Adding the LightGBM score to it adds 20.5 points [16.3, 25.5]. When analysts can only review a fixed share of transactions, logistic regression ranked by expected loss catches more fraud value than LightGBM ranked by probability alone, at every capacity from 0.5% to 10%.
 - **Calibration matters as much as ranking.** Class weights leave LightGBM's AUC almost unchanged but miscalibrate its probabilities, cutting Bayes-rule savings from 61.7% to 38.6%. Isotonic recalibration on the validation period restores them to 62.6%. For logistic regression, re-balancing (class weights, under-sampling, SMOTE-NC) changes nothing once probabilities are corrected.
-- **Several smaller effects are noise.** The client-behaviour features inspired by the Kaggle winners do not change savings or PR-AUC by a statistically significant amount.
+- **Several smaller effects are noise.** The client-behaviour features inspired by the Kaggle winners have bootstrap intervals for savings and PR-AUC that include zero.
 
 ## Repository contents
 
