@@ -1,0 +1,3 @@
+,median (ms),95th percentile (ms)
+LogReg – no rebalancing,7.315050053875893,11.443780094850789
+LightGBM – no rebalancing,5.182549939490855,6.289900024421512

@@ -1,0 +1,6 @@
+target capacity,quantity,estimate,CI 2.5%,CI 97.5%,excludes 0
+0.005,Δ savings: LogReg p × amount − LightGBM p only,0.13945358911431177,0.07192197471121396,0.19831562595622554,yes
+0.01,Δ savings: LogReg p × amount − LightGBM p only,0.13524081235848537,0.0685123177861854,0.19934969880945985,yes
+0.02,Δ savings: LogReg p × amount − LightGBM p only,0.1387158480922176,0.0736745472590409,0.20362179001517997,yes
+0.05,Δ savings: LogReg p × amount − LightGBM p only,0.06079494279363365,-0.005346340761727771,0.11415444655657901,no
+0.1,Δ savings: LogReg p × amount − LightGBM p only,0.01579332255166414,-0.06448299792754798,0.07235020275868083,no
