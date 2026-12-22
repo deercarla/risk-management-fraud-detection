@@ -1,2 +1,14 @@
-kaggle-data/test_transaction.csv
-kaggle-data/train_transaction.csv
+# Kaggle data must be downloaded by each user, not redistributed
+kaggle-data/
+
+# Python and Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
